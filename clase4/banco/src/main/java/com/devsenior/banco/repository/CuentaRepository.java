@@ -6,6 +6,7 @@ import org.springframework.data.jpa.repository.JpaRepository;
 
 import com.devsenior.banco.model.Cuenta;
 
+
 public interface CuentaRepository extends JpaRepository<Cuenta, Long>{
    
     // Query methods
